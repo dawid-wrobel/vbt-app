@@ -1,0 +1,6 @@
+[submodule "vbt-backend"]
+	path = vbt-backend
+	url = https://github.com/dawid-wrobel/vbt-backend.git
+[submodule "vbt-tracker"]
+	path = vbt-tracker
+	url = https://github.com/dawid-wrobel/vbt-tracker.git
